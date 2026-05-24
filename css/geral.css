@@ -1,0 +1,77 @@
+/* -- Geral -- */ 
+* {
+    margin: 0;
+	padding: 0;
+	border: 0;
+	box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #efefef;
+    color: #333;
+    height: 100%;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+main{
+    flex: 1;
+}
+
+/* -- HEADER -- */
+
+.header-section {
+    background-color: #780000;
+    padding: 10px 0;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 5px 30px;
+}
+
+.header-sections {
+    display: flex;
+    gap: 30px;
+}
+
+.header-section-item {
+    color: #FFF;
+    font-size: 20px;
+    font-weight: 600;
+    transition: color 0.3s ease;
+    text-decoration: none;
+}
+
+.header-icons {
+    display: flex;
+    gap: 30px;
+}
+
+.header-icon-item {
+    width: 40px;
+    height: 40px;
+    object-fit: contain;
+}
+
+/* -- FOOTER -- */
+
+.footer-section {
+
+    background-color: #780000;
+
+    padding: 20px 0;
+
+    text-align: center;
+
+    margin-top: auto;
+
+}
+
+.footer-text {
+    color: #FFF;
+    font-size: 16 px;
+    font-weight: 500;
+ }

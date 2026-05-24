@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link rel="stylesheet"href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <title>Tela Inicial - Robson</title>
+</head>
+<body>
+    
+    <header class="header-section">
+        <img src="img/logo_cinza.png" alt="Logo" class="header-icon">
+        <div class="header-sections">
+            <a href="./home.html" class="header-section-item">Home</a>
+            <a href="./relatorios.html" class="header-section-item">Relatórios</a>
+        </div>
+
+        <div class="header-icons">
+            <img src="img/icons/icon_notification.png" alt="Notificações" class="header-icon-item">
+            <a href="./index.html" class="header-icon-link"><img src="./img/icons/icon_logout.png" alt="Sair" class="header-icon-item"></a>
+        </div>
+    </header>
+
+ <!-- CONTAINER -->
+    <main class="container">
+        <!-- TÍTULO -->
+        <div class="page-title">
+            <span class="material-symbols-outlined">
+                description
+            </span>
+            <h1>Ordens de Serviço (OS)</h1>
+        </div>
+
+
+        <!-- FILTROS -->
+        <section class="filters">
+
+    <input type="text"
+           placeholder="Buscar OS..."
+           id="search-input">
+
+    <!-- TÉCNICO -->
+    <select id="filter-tecnico">
+
+        <option value="Todos">
+            Técnico Responsável: Todos
+        </option>
+
+        <option value="Fulano da Silva">
+            Fulano da Silva
+        </option>
+
+        <option value="Ciclano Moreira">
+            Ciclano Moreira
+        </option>
+
+        <option value="Beltrano Jesus">
+            Beltrano Jesus
+        </option>
+
+        <option value="Tarciano Rocha">
+            Tarciano Rocha
+        </option>
+
+    </select>
+
+
+    <!-- STATUS -->
+    <select id="filter-status">
+
+        <option value="Todos">
+            Status: Todos
+        </option>
+
+        <option value="Em execução">
+            Em execução
+        </option>
+
+        <option value="Aberto">
+            Aberto
+        </option>
+
+        <option value="Finalizado">
+            Finalizado
+        </option>
+
+    </select>
+
+
+    <!-- PRIORIDADE -->
+    <select id="filter-prioridade">
+
+        <option value="Todos">
+            Prioridade: Todos
+        </option>
+
+        <option value="Alta">
+            Alta
+        </option>
+
+        <option value="Média">
+            Média
+        </option>
+
+        <option value="Baixa">
+            Baixa
+        </option>
+
+    </select>
+
+
+    <!-- SLA -->
+    <select id="filter-sla">
+
+        <option value="Todos">
+            SLA: Todos
+        </option>
+
+        <option value="Ok">
+            Ok
+        </option>
+
+        <option value="Em atraso">
+            Em atraso
+        </option>
+
+        <option value="Próximo ao prazo">
+            Próximo ao prazo
+        </option>
+
+    </select>
+
+</section>
+
+
+        <!-- TABELA -->
+        <section class="table-container">
+            <table>
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Abertura</th>
+                        <th>Técnico Responsável</th>
+                        <th>Status</th>
+                        <th>Prioridade</th>
+                        <th>SLA</th>
+                        <th> </th>
+                    </tr>
+                </thead>
+                <tbody id="table-body">
+                </tbody>
+            </table>
+        </section>
+
+        <!-- PAGINAÇÃO -->
+        <div class="pagination" id="pagination">
+            <button>
+                <span class="material-symbols-outlined">
+                    chevron_left
+                </span>
+            </button>
+
+            <button class="active">1</button>
+            <button>2</button>
+            <button>3</button>
+
+            <button>
+                <span class="material-symbols-outlined">
+                    chevron_right
+                </span>
+            </button>
+
+        </div>
+    </main>
+
+
+    <footer class="footer-section">
+        <p class="footer-text">© 2026 Robson. Todos os direitos reservados.</p>
+    </footer>
+    
+    <script src="./js/home.js"></script>
+</body>
+</html>

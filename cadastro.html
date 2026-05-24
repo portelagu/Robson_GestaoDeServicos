@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/cadastro.css">
+    <title>Tela de Cadastro - Robson</title>
+</head>
+<body>
+    <section class="sign-up-section">
+        <div class='signup-image-div'><img src='./img/illustrations/ilu_signup.png' alt="ilustração de uma pessoa se cadastrando" class='signup-image'/></div>
+        <aside class="signup-form-section">
+
+            <div class="signup-form-description">
+                <h1 class="signup-form-title">Cadastrar Conta</h1>
+                <p class="signup-form-subtitle">Seja bem-vindo(a)!</p>
+            </div>
+                
+            <form action="#" class="signup-form">
+                <div class='signup-form-input-div'>
+                <img src='./img/icons/icon_name.png' alt="ícone de usuário" class="signup-form-icon" />
+                <input type="text" class="signup-form-element" placeholder='Digite o nome completo' id="name_input" required/>
+                </div>
+
+                <div class='signup-form-input-div'>
+                <img src='./img/icons/icon_cnpj.png' alt="ícone de usuário" class="signup-form-icon" />
+                <input type="text" class="signup-form-element" placeholder='Digite o CNPJ da empresa' id="cnpj_input" maxlength="18" required/>
+                </div>
+
+                <div class='signup-form-input-div'>
+                <img src='./img/icons/icon_email.png' alt="ícone de e-mail" class="signup-form-icon" />
+                <input type="email" class="signup-form-element" placeholder='Digite o e-mail corporativo' required/>
+                </div>
+
+                <div class='signup-form-input-div'>
+                <img src='./img/icons/icon_password.png' alt="ícone de senha" class="signup-form-icon" />
+                <input type="password" class="signup-form-element" placeholder='Digite a senha' id="password1"required/>
+                </div>
+
+                <div class='signup-form-input-div'>
+                <img src='./img/icons/icon_password.png' alt="ícone de senha" class="signup-form-icon" />
+                <input type="password" class="signup-form-element" placeholder='Digite a senha novamente' id="password2" required/>
+                </div>
+                <p id="password-error" class="password-error"></p>
+
+                <div class='signup-form-input-submit-div'>
+                    <input type="submit" id="submit-button" class="sign-up-form-submit" value="Realizar Cadastro"/>
+                </div>
+
+                    <p class="signup-form-login-option">Já possui conta? <a href="./index.html" class='signup-form-login-link'>Entre aqui</a></p>
+            </form>
+        </aside>
+    </section>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="./js/cadastro.js"></script>
+</body>
+</html>

@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/home.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet"href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/os_aberta.css">
+    <title>OS Aberta - Robson</title>
+</head>
+<body>
+    
+    <header class="header-section">
+        <img src="img/logo_cinza.png" alt="Logo" class="header-icon">
+        <div class="header-sections">
+            <a href="./home.html" class="header-section-item">Home</a>
+            <a href="./relatorios.html" class="header-section-item">Relatórios</a>
+        </div>
+
+        <div class="header-icons">
+            <img src="img/icons/icon_notification.png" alt="Notificações" class="header-icon-item">
+            <a href="./index.html" class="header-icon-link"><img src="./img/icons/icon_logout.png" alt="Sair" class="header-icon-item"></a>
+        </div>
+    </header>
+
+    
+    <!-- MAIN -->
+    <main class="os-details-main-container">
+
+
+        <!-- VOLTAR -->
+        <a href="./home.html"
+           class="os-details-back-button">
+
+            <span class="material-symbols-outlined">
+                keyboard_double_arrow_left
+            </span>
+
+            Voltar a tela inicial
+
+        </a>
+
+
+
+        <!-- LINHA -->
+        <div class="os-details-divider"></div>
+
+
+
+
+
+        <!-- CARD -->
+        <section class="os-details-card-container">
+
+
+            <!-- HEADER -->
+            <div class="os-details-card-header">
+
+                <h1 class="os-details-card-title">
+
+                    Detalhes da Ordem de Serviço - ID #1703
+
+                </h1>
+
+            </div>
+
+
+
+
+
+            <!-- GRID -->
+            <div class="os-details-grid-layout">
+
+
+
+                <!-- ESQUERDA -->
+                <div class="os-details-left-column">
+
+
+                    <!-- NOME -->
+                    <div class="os-details-info-block">
+
+                        <p class="os-details-label">
+                            Nome:
+                        </p>
+
+                        <p class="os-details-value">
+
+                            Reinicialização automática de notebook
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- DATA -->
+                    <div class="os-details-info-block">
+
+                        <p class="os-details-label">
+                            Data de Abertura:
+                        </p>
+
+                        <p class="os-details-value">
+
+                            19/04/2026 às 00:00
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- TÉCNICO -->
+                    <div class="os-details-info-block">
+
+                        <p class="os-details-label">
+                            Técnico Responsável:
+                        </p>
+
+                        <p class="os-details-value">
+
+                            Fulano da Silva
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- SOLICITANTE -->
+                    <div class="os-details-info-block">
+
+                        <p class="os-details-label">
+                            Solicitante:
+                        </p>
+
+                        <p class="os-details-value">
+
+                            beltrana.reis@robson.com
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- PRIORIDADE -->
+                    <div class="os-details-info-block">
+
+                        <p class="os-details-label">
+                            Prioridade:
+                        </p>
+
+                        <p class="os-details-value">
+
+                            Alta
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- DESCRIÇÃO -->
+                    <div class="os-details-info-block-column">
+
+                        <p class="os-details-label">
+                            Descrição:
+                        </p>
+
+                        <p class="os-details-value">
+
+                            Após uma atualização de sistema,
+                            a máquina do colaborador está
+                            reiniciando de forma automática
+                            muitas vezes ao dia durante o expediente.
+
+                        </p>
+
+                    </div>
+
+
+
+                    <!-- COMENTÁRIO -->
+                    <div class="os-details-info-block-column">
+
+                        <p class="os-details-label">
+                            Comentário do solicitante:
+                        </p>
+
+                        <p class="os-details-value">
+
+                            Meu notebook não para de reiniciar
+                            sozinho... preciso de ajuda urgente.
+
+                        </p>
+
+                    </div>
+
+
+
+
+                    <!-- EVIDÊNCIA -->
+                    <div class="os-details-evidence-container">
+
+                        <p class="os-details-label">
+                            Evidências:
+                        </p>
+
+                        <div class="os-details-evidence-item">
+
+                            <img src="./img/notebook.png"
+                                 alt="Notebook">
+
+                            <span>
+
+                                notebook_reiniciando.jpg
+
+                            </span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+
+
+                <!-- DIREITA -->
+                <div class="os-details-right-column">
+
+
+
+                    <!-- STATUS -->
+                    <div class="os-details-info-block-icon">
+
+                        <div>
+
+                            <p class="os-details-label">
+                                Status:
+                            </p>
+
+                            <p class="os-details-value"
+                               id="os-details-status-value">
+
+                                Em execução
+
+                            </p>
+
+                        </div>
+
+                        <button class="os-details-edit-button"
+                                data-type="status">
+
+                            <span class="material-symbols-outlined">
+                                edit
+                            </span>
+
+                        </button>
+
+                    </div>
+
+
+
+
+
+                    <!-- SLA INFO -->
+                    <div class="os-details-info-block-icon">
+
+                        <div>
+
+                            <p class="os-details-label">
+                                Informações de SLA
+                            </p>
+
+                            <p class="os-details-value"
+                               id="os-details-sla-value">
+
+                                <strong>Resposta:</strong>
+                                24 Horas restantes
+
+                                <br>
+
+                                <strong>Resolução do Problema:</strong>
+                                48 Horas restantes
+
+                            </p>
+
+                        </div>
+
+                        <button class="os-details-edit-button"
+                                data-type="sla">
+
+                            <span class="material-symbols-outlined">
+                                edit
+                            </span>
+
+                        </button>
+
+                    </div>
+
+
+
+
+
+                    <!-- TIPO -->
+                    <div class="os-details-info-block-icon">
+
+                        <div>
+
+                            <p class="os-details-label">
+                                Tipo:
+                            </p>
+
+                            <p class="os-details-value"
+                               id="os-details-tipo-value">
+
+                                Problema de Software
+
+                            </p>
+
+                        </div>
+
+                        <button class="os-details-edit-button"
+                                data-type="tipo">
+
+                            <span class="material-symbols-outlined">
+                                edit
+                            </span>
+
+                        </button>
+
+                    </div>
+
+
+
+
+
+                    <!-- CHAT -->
+                    <div class="os-details-chat-container">
+
+
+                        <!-- HEADER -->
+                        <div class="os-details-chat-header">
+
+                            <span class="material-symbols-outlined">
+                                chat
+                            </span>
+
+                            Histórico de Conversa
+
+                        </div>
+
+
+
+                        <!-- MENSAGENS -->
+                        <div class="os-details-chat-messages"
+                             id="os-details-chat-messages">
+
+                        </div>
+
+
+
+                        <!-- INPUT -->
+                        <div class="os-details-chat-input-area">
+
+                            <input type="text"
+                                   id="os-details-chat-input"
+                                   placeholder="Escreva sua mensagem aqui...">
+
+                            <button id="os-details-send-message-button">
+
+                                <span class="material-symbols-outlined">
+                                    send
+                                </span>
+
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+
+
+
+                    <!-- CHECKBOX -->
+                    <div class="os-details-finish-container">
+
+                        <input type="checkbox"
+                               id="os-details-finish-checkbox">
+
+                        <label for="os-details-finish-checkbox">
+
+                            Concluir OS
+
+                        </label>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="footer-section">
+        <p class="footer-text">© 2026 Robson. Todos os direitos reservados.</p>
+    </footer>
+    <script src="./js/os_aberta.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    
+</body>
+</html>

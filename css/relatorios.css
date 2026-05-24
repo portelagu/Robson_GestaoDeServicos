@@ -1,0 +1,449 @@
+/* MAIN */
+
+.reports-main-container{
+
+    width: 95%;
+
+    margin: 30px auto;
+
+}
+
+
+
+
+
+/* TÍTULO */
+
+.reports-title-section{
+
+    margin-bottom: 20px;
+
+}
+
+.reports-title-content{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #8b0000;
+
+}
+
+.reports-title-content h1{
+
+    font-size: 32px;
+    font-weight: 700;
+
+}
+
+.reports-title-content .material-symbols-outlined{
+
+    font-size: 36px;
+
+}
+
+
+
+
+
+/* DIVIDER */
+
+.reports-divider{
+
+    width: 100%;
+    height: 2px;
+
+    background: #d7b2b2;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+
+
+/* FILTROS */
+
+.reports-filters-section{
+
+    display: flex;
+    gap: 15px;
+
+    flex-wrap: wrap;
+
+    margin-bottom: 20px;
+
+}
+
+.reports-filters-section select{
+
+    height: 45px;
+
+    padding: 0 15px;
+
+    border: 1px solid #bbb;
+
+    background: white;
+
+    font-family: "Montserrat", sans-serif;
+
+    border-radius: 6px;
+
+}
+
+
+
+
+
+/* CARDS */
+
+.reports-cards-grid{
+
+    display: grid;
+
+    grid-template-columns: repeat(4, 1fr);
+
+    gap: 20px;
+
+    margin-bottom: 25px;
+
+}
+
+.reports-info-card{
+
+    background: white;
+
+    border: 1px solid #c9c9c9;
+
+    border-radius: 8px;
+
+    padding: 18px;
+
+    display: flex;
+    align-items: center;
+    gap: 18px;
+
+}
+
+.reports-info-icon{
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.reports-info-icon .material-symbols-outlined{
+
+    font-size: 48px;
+
+}
+
+
+
+/* CORES DOS ÍCONES */
+
+.reports-info-icon.icon-blue{
+    color: #2d6cdf;
+}
+
+.reports-info-icon.icon-red{
+    color: #e53935;
+}
+
+.reports-info-icon.icon-orange{
+    color: #f4a340;
+}
+
+.reports-info-icon.icon-green{
+    color: #4caf50;
+}
+
+
+
+
+
+.reports-card-label{
+
+    font-size: 15px;
+    font-weight: 600;
+
+    color: #666;
+
+}
+
+.reports-card-number{
+
+    font-size: 42px;
+    font-weight: 700;
+
+}
+
+.reports-card-number span{
+
+    font-size: 16px;
+    font-weight: 500;
+
+}
+
+
+
+
+
+/* GRÁFICOS */
+
+.reports-charts-grid{
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 25px;
+
+    margin-bottom: 25px;
+
+}
+
+.reports-chart-card{
+
+    background: white;
+
+    border: 1px solid #c9c9c9;
+
+    border-radius: 8px;
+
+    padding: 20px;
+
+}
+
+.reports-chart-card h2{
+
+    text-align: center;
+
+    margin-bottom: 20px;
+
+}
+
+.reports-chart-header{
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+
+
+/* TABELA */
+
+.reports-table-container{
+
+    background: white;
+
+    border: 1px solid #c9c9c9;
+
+    margin-bottom: 20px;
+
+}
+
+.reports-table-container table{
+
+    width: 100%;
+
+    border-collapse: collapse;
+
+}
+
+.reports-table-container thead{
+
+    background: #9c9c9c;
+
+    color: white;
+
+}
+
+.reports-table-container th{
+
+    padding: 18px;
+
+    font-size: 18px;
+
+}
+
+.reports-table-container td{
+
+    padding: 16px;
+
+    border-bottom: 1px solid #ddd;
+
+    text-align: center;
+
+}
+
+
+
+
+
+/* BADGES */
+
+.badge{
+
+    min-width: 140px;
+    height: 38px;
+
+    padding: 0 16px;
+
+    border-radius: 8px;
+
+    color: white;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+}
+
+.blue{
+    background: #1670d8;
+}
+
+.red{
+    background: #dd2525;
+}
+
+.green{
+    background: #0a9e33;
+}
+
+.yellow{
+    background: #d4b100;
+}
+
+
+
+
+
+/* PAGINAÇÃO */
+
+.reports-pagination{
+
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    margin-bottom: 25px;
+
+}
+
+.reports-pagination button{
+
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid #aaa;
+
+    background: white;
+
+    cursor: pointer;
+
+}
+
+.reports-pagination .active{
+
+    background: #666;
+
+    color: white;
+
+}
+
+
+
+
+
+/* EXPORTAR */
+
+.reports-export-buttons{
+
+    display: flex;
+    justify-content: flex-end;
+
+    gap: 15px;
+
+}
+
+.reports-export-btn{
+
+    border: none;
+
+    padding: 14px 22px;
+
+    border-radius: 8px;
+
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    cursor: pointer;
+
+}
+
+.green-btn{
+    background: #1f8f3c;
+}
+
+.red-btn{
+    background: #9f1f1f;
+}
+
+
+
+
+
+/* RESPONSIVO */
+
+@media(max-width: 1100px){
+
+    .reports-cards-grid{
+
+        grid-template-columns: 1fr 1fr;
+
+    }
+
+}
+
+
+@media(max-width: 900px){
+
+    .reports-charts-grid{
+
+        grid-template-columns: 1fr;
+
+    }
+
+}
+
+
+@media(max-width: 700px){
+
+    .reports-cards-grid{
+
+        grid-template-columns: 1fr;
+
+    }
+
+}

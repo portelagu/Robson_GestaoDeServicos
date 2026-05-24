@@ -1,0 +1,533 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Relatórios - Robson</title>
+
+    <link rel="stylesheet" href="css/geral.css">
+    <link rel="stylesheet" href="css/relatorios.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@100..900&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet"
+          href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined" />
+
+    <link rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
+
+</head>
+
+<body>
+
+
+
+    <!-- HEADER -->
+    <header class="header-section">
+
+        <img src="img/logo_cinza.png"
+             alt="Logo"
+             class="header-icon">
+
+        <div class="header-sections">
+
+            <a href="./home.html"
+               class="header-section-item">
+
+                Home
+
+            </a>
+
+            <a href="./relatorios.html"
+               class="header-section-item">
+
+                Relatórios
+
+            </a>
+
+        </div>
+
+        <div class="header-icons">
+
+            <img src="img/icons/icon_notification.png"
+                 alt="Notificações"
+                 class="header-icon-item">
+
+            <a href="./index.html"
+               class="header-icon-link">
+
+                <img src="./img/icons/icon_logout.png"
+                     alt="Sair"
+                     class="header-icon-item">
+
+            </a>
+
+        </div>
+
+    </header>
+
+
+
+
+
+    <!-- MAIN -->
+    <main class="reports-main-container">
+
+
+
+        <!-- TÍTULO -->
+        <section class="reports-title-section">
+
+            <div class="reports-title-content">
+
+                <span class="material-symbols-outlined">
+                    analytics
+                </span>
+
+                <h1>
+                    Reporte de Relatórios
+                </h1>
+
+            </div>
+
+        </section>
+
+
+
+
+
+        <!-- LINHA -->
+        <div class="reports-divider"></div>
+
+
+
+
+
+
+        <!-- FILTROS -->
+        <section class="reports-filters-section">
+
+
+
+            <select id="report-filter-period">
+
+                <option>
+                    Período: 01/04/2026 - 30/04/2026
+                </option>
+
+            </select>
+
+
+
+
+            <select id="report-filter-priority">
+
+                <option>
+                    Prioridade: Todos
+                </option>
+
+                <option>Alta</option>
+                <option>Média</option>
+                <option>Baixa</option>
+
+            </select>
+
+
+
+
+            <select id="report-filter-status">
+
+                <option>
+                    Status: Todos
+                </option>
+
+                <option>Em execução</option>
+                <option>Aberto</option>
+                <option>Finalizado</option>
+
+            </select>
+
+
+
+
+            <select id="report-filter-technician">
+
+                <option>
+                    Técnico Responsável: Todos
+                </option>
+
+                <option>Fulano da Silva</option>
+                <option>Ciclano Moreira</option>
+                <option>Beltrano Jesus</option>
+                <option>Tarciano Rocha</option>
+
+            </select>
+
+
+
+
+            <select id="report-filter-sla">
+
+                <option>
+                    SLA: Todos
+                </option>
+
+                <option>Ok</option>
+                <option>Em atraso</option>
+
+            </select>
+
+        </section>
+
+
+
+
+
+
+
+
+
+        <!-- CARDS -->
+        <section class="reports-cards-grid">
+
+
+
+
+            <!-- CARD -->
+            <div class="reports-info-card">
+
+                <div class="reports-info-icon icon-blue">
+
+                    <span class="material-symbols-outlined">
+                        inventory_2
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <p class="reports-card-label">
+                        Total de chamados
+                    </p>
+
+                    <h2 class="reports-card-number">
+                        96
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+            <!-- CARD -->
+            <div class="reports-info-card">
+
+                <div class="reports-info-icon icon-red">
+
+                    <span class="material-symbols-outlined">
+                        shield
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <p class="reports-card-label">
+                        Fora do SLA
+                    </p>
+
+                    <h2 class="reports-card-number">
+                        12
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+            <!-- CARD -->
+            <div class="reports-info-card">
+
+                <div class="reports-info-icon icon-orange">
+
+                    <span class="material-symbols-outlined">
+                        schedule
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <p class="reports-card-label">
+                        Tempo de resolução
+                    </p>
+
+                    <h2 class="reports-card-number">
+
+                        5.2h
+
+                        <span>
+                            /média
+                        </span>
+
+                    </h2>
+
+                </div>
+
+            </div>
+
+
+
+
+
+
+
+            <!-- CARD -->
+            <div class="reports-info-card">
+
+                <div class="reports-info-icon icon-green">
+
+                    <span class="material-symbols-outlined">
+                        task_alt
+                    </span>
+
+                </div>
+
+                <div>
+
+                    <p class="reports-card-label">
+                        Dentro do SLA
+                    </p>
+
+                    <h2 class="reports-card-number">
+                        84
+                    </h2>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- GRÁFICOS -->
+        <section class="reports-charts-grid">
+
+
+
+
+            <!-- GRÁFICO 1 -->
+            <div class="reports-chart-card">
+
+                <h2>
+                    Chamados por Técnico
+                </h2>
+
+                <canvas id="technicianChart"></canvas>
+
+            </div>
+
+
+
+
+
+
+
+            <!-- GRÁFICO 2 -->
+            <div class="reports-chart-card">
+
+                <div class="reports-chart-header">
+
+                    <h2>
+                        Evolução dos Chamados
+                    </h2>
+
+                    <select>
+
+                        <option>
+                            Filtrar por: Semana
+                        </option>
+
+                    </select>
+
+                </div>
+
+                <canvas id="evolutionChart"></canvas>
+
+            </div>
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- TABELA -->
+        <section class="reports-table-container">
+
+            <table>
+
+                <thead>
+
+                    <tr>
+
+                        <th>ID</th>
+                        <th>Abertura</th>
+                        <th>Técnico Responsável</th>
+                        <th>Status</th>
+                        <th>Prioridade</th>
+                        <th>SLA</th>
+
+                    </tr>
+
+                </thead>
+
+
+                <!-- TABELA DINÂMICA -->
+                <tbody id="reports-table-body"></tbody>
+
+            </table>
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- PAGINAÇÃO -->
+        <section class="reports-pagination"
+                 id="reports-pagination">
+
+            <button id="prev-page">
+
+                <span class="material-symbols-outlined">
+                    chevron_left
+                </span>
+
+            </button>
+
+
+
+
+            <!-- BOTÕES GERADOS VIA JS -->
+
+
+
+
+            <button id="next-page">
+
+                <span class="material-symbols-outlined">
+                    chevron_right
+                </span>
+
+            </button>
+
+        </section>
+
+
+
+
+
+
+
+
+
+
+
+
+        <!-- EXPORTAR -->
+        <section class="reports-export-buttons">
+
+
+
+            <button class="reports-export-btn green-btn">
+
+                <span class="material-symbols-outlined">
+                    description
+                </span>
+
+                Exportar Excel
+
+            </button>
+
+
+
+
+
+
+            <button class="reports-export-btn red-btn">
+
+                <span class="material-symbols-outlined">
+                    picture_as_pdf
+                </span>
+
+                Exportar PDF
+
+            </button>
+
+        </section>
+
+    </main>
+
+
+
+
+
+
+
+    <!-- CHART JS -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <!-- JS -->
+    <script src="./js/relatorios.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- FOOTER -->
+    <footer class="footer-section">
+
+        <p class="footer-text">
+            © 2026 Robson. Todos os direitos reservados.
+        </p>
+
+    </footer>
+
+</body>
+</html>

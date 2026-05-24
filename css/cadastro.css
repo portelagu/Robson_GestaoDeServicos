@@ -1,0 +1,257 @@
+/* -- Geral -- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #efefef;
+    color: #333;
+}
+
+/* -- Cadastro -- */
+
+.sign-up-section {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* -- Imagem -- */
+
+.signup-image-div {
+    width: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.signup-image {
+    max-width: 80%;
+    height: auto;
+}
+
+/* -- Área do formulário -- */
+
+.signup-form-section {
+    width: 50%;
+    background-color: #780000;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-height: 100vh;
+
+    padding: 40px 0;
+}
+
+/* -- Título e descrição -- */
+
+.signup-form-description {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+.signup-form-title {
+    font-size: 70px;
+    font-weight: 700;
+    color: #E5E5E5;
+
+    margin-top: 20px;
+}
+
+.signup-form-subtitle {
+    font-size: 25px;
+    font-weight: 400;
+    color: #E5E5E5;
+}
+
+/* -- Formulário -- */
+
+.signup-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/* -- Inputs -- */
+
+.signup-form-input-div {
+    background-color: #E5E5E5;
+
+    display: flex;
+    align-items: center;
+
+    width: 70%;
+
+    gap: 10px;
+
+    padding: 12px 15px;
+
+    border-radius: 15px;
+
+    margin: 7px 0;
+}
+
+.signup-form-icon {
+    width: 22px;
+    height: 22px;
+    object-fit: contain;
+}
+
+.signup-form-element {
+    background-color: #E5E5E5;
+
+    width: 100%;
+
+    border: none;
+
+    font-size: 16px;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+.signup-form-element::placeholder {
+    color: #780000;
+}
+
+.signup-form-element:focus {
+    outline: none;
+}
+
+/* -- Radio buttons -- */
+
+.signup-form-input-radio-div {
+    display: flex;
+
+    gap: 20px;
+
+    width: 70%;
+
+    margin: 10px 0 15px 0;
+}
+
+.signup-form-input-radio {
+    display: flex;
+    align-items: center;
+
+    gap: 5px;
+}
+
+.signup-form-input-radio-label {
+    color: #E5E5E5;
+    font-weight: 500;
+}
+
+/* -- Botão submit -- */
+
+.signup-form-input-submit-div {
+    background-color: #E5E5E5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 70%;
+
+    padding: 12px;
+
+    border-radius: 15px;
+
+    margin-top: 10px;
+
+    cursor: pointer;
+}
+
+.sign-up-form-submit {
+    background-color: transparent;
+
+    border: none;
+
+    color: #780000;
+
+    font-weight: 600;
+    font-size: 25px;
+
+    cursor: pointer;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* -- Link login -- */
+
+.signup-form-login-option {
+    color: #E5E5E5;
+
+    margin-top: 10px;
+
+    font-size: 14px;
+}
+
+.signup-form-login-link {
+    font-weight: 700;
+
+    color: #E5E5E5;
+
+    text-decoration: none;
+}
+
+.signup-form-login-link:hover {
+    text-decoration: underline;
+}
+
+/* -- Responsividade -- */
+
+@media (max-width: 900px) {
+
+    .sign-up-section {
+        flex-direction: column;
+    }
+
+    .signup-image-div {
+        width: 100%;
+        padding: 30px 20px 10px 20px;
+    }
+
+    .signup-image {
+        max-width: 300px;
+    }
+
+    .signup-form-section {
+        width: 100%;
+        padding: 30px 20px;
+    }
+
+    .signup-form-title {
+        font-size: 45px;
+    }
+
+    .signup-form-subtitle {
+        font-size: 18px;
+    }
+
+    .signup-form-input-div,
+    .signup-form-input-submit-div,
+    .signup-form-input-radio-div {
+        width: 90%;
+    }
+}
+
+.password-error {
+    color: #ffb3b3;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}

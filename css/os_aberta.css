@@ -1,0 +1,377 @@
+/* MAIN */
+
+.os-details-main-container{
+
+    width: 95%;
+
+    margin: 30px auto;
+
+    flex: 1;
+
+}
+
+
+
+/* VOLTAR */
+
+.os-details-back-button{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    width: fit-content;
+
+    color: #7b0000;
+
+    text-decoration: none;
+
+    font-size: 18px;
+    font-weight: 700;
+
+    margin-bottom: 20px;
+
+}
+
+.os-details-back-button:hover{
+
+    opacity: 0.8;
+
+}
+
+
+
+/* DIVIDER */
+
+.os-details-divider{
+
+    width: 100%;
+    height: 2px;
+
+    background-color: #cfa2a2;
+
+    margin-bottom: 20px;
+
+}
+
+
+
+/* CARD */
+
+.os-details-card-container{
+
+    border: 1px solid #8d8d8d;
+
+    background-color: white;
+
+}
+
+
+
+/* HEADER CARD */
+
+.os-details-card-header{
+
+    background-color: #444;
+
+    padding: 18px 22px;
+
+}
+
+.os-details-card-title{
+
+    color: white;
+
+    font-size: 20px;
+    font-weight: 700;
+
+}
+
+
+
+/* GRID */
+
+.os-details-grid-layout{
+
+    display: grid;
+
+    grid-template-columns: 1fr 1fr;
+
+    gap: 40px;
+
+    padding: 20px;
+
+}
+
+
+
+/* COLUNAS */
+
+.os-details-left-column,
+.os-details-right-column{
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 16px;
+
+}
+
+
+
+/* INFO */
+
+.os-details-info-block{
+
+    border-bottom: 1px solid #ddd;
+
+    padding-bottom: 12px;
+
+    display: flex;
+    gap: 5px;
+
+    flex-wrap: wrap;
+
+}
+
+.os-details-info-block-column{
+
+    border-bottom: 1px solid #ddd;
+
+    padding-bottom: 12px;
+
+}
+
+.os-details-label{
+
+    font-weight: 700;
+
+    font-size: 16px;
+
+}
+
+.os-details-value{
+
+    font-size: 16px;
+
+    line-height: 1.5;
+
+}
+
+.os-details-text-danger{
+
+    color: #d90000;
+
+}
+
+
+
+/* BLOCO COM ÍCONE */
+
+.os-details-info-block-icon{
+
+    border-bottom: 1px solid #ddd;
+
+    padding-bottom: 12px;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    gap: 20px;
+
+}
+
+.os-details-edit-button{
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+}
+
+.os-details-edit-button .material-symbols-outlined{
+
+    font-size: 24px;
+
+}
+
+
+
+/* EVIDÊNCIA */
+
+.os-details-evidence-container{
+
+    display: flex;
+    flex-direction: column;
+
+    gap: 10px;
+
+}
+
+.os-details-evidence-item{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+}
+
+.os-details-evidence-item img{
+
+    width: 35px;
+    height: 35px;
+
+    object-fit: cover;
+
+}
+
+
+
+/* CHAT */
+
+.os-details-chat-container{
+
+    border-radius: 14px;
+
+    overflow: hidden;
+
+    border: 1px solid #777;
+
+}
+
+.os-details-chat-header{
+
+    background-color: #2f2f2f;
+
+    color: white;
+
+    padding: 12px 15px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    font-weight: 700;
+
+}
+
+.os-details-chat-messages{
+
+    background-color: #bdbdbd;
+
+    height: 220px;
+
+    overflow-y: auto;
+
+    padding: 12px;
+
+    font-size: 15px;
+
+}
+
+.os-details-chat-message{
+
+    margin-bottom: 12px;
+
+    line-height: 1.5;
+
+}
+
+
+
+/* INPUT CHAT */
+
+.os-details-chat-input-area{
+
+    background-color: #ececec;
+
+    display: flex;
+    align-items: center;
+
+    padding: 10px;
+
+}
+
+.os-details-chat-input-area input{
+
+    flex: 1;
+
+    border: none;
+
+    background: transparent;
+
+    outline: none;
+
+    font-size: 14px;
+
+}
+
+.os-details-chat-input-area button{
+
+    border: none;
+
+    background: transparent;
+
+    cursor: pointer;
+
+}
+
+
+
+/* CHECKBOX */
+
+.os-details-finish-container{
+
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    margin-top: 10px;
+
+}
+
+.os-details-finish-container input{
+
+    width: 20px;
+    height: 20px;
+
+}
+
+.swal-select-center{
+
+    text-align: center !important;
+
+}
+
+
+
+/* CENTRALIZA AS OPTIONS */
+
+.swal2-select option{
+
+    text-align: center;
+
+}
+
+.swal-popup-custom{
+
+    display: flex !important;
+
+    flex-direction: column;
+
+    align-items: center;
+
+}
+
+
+
+.swal-select-custom{
+
+    width: 80% !important;
+
+    margin: 0 auto !important;
+
+}

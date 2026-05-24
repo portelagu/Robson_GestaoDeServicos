@@ -1,0 +1,206 @@
+
+/* CONTAINER */
+
+.container{
+    width: 95%;
+    margin: 30px auto;
+}
+
+/* TÍTULO */
+
+.page-title{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    color: #8b0000;
+    margin-bottom: 30px;
+}
+
+.page-title h1{
+    font-size: 34px;
+}
+
+/* FILTROS */
+
+.filters{
+    display: flex;
+    gap: 15px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.filters input,
+.filters select{
+    height: 45px;
+    padding: 0 15px;
+
+    border: 1px solid #999;
+    background: white;
+}
+
+.filters input{
+    width: 220px;
+}
+
+.btn-new{
+    background: #34a853;
+    color: white;
+
+    border: none;
+
+    padding: 0 20px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    cursor: pointer;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+/* TABELA */
+
+.table-container{
+    background: white;
+    border: 1px solid #bbb;
+}
+
+table{
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead{
+    background: #9b9b9b;
+    color: white;
+}
+
+th{
+    padding: 18px;
+    font-size: 18px;
+}
+
+td{
+    padding: 16px;
+    border-bottom: 1px solid #ddd;
+    text-align: center;
+}
+
+tbody tr:hover{
+    background: #f5f5f5;
+}
+
+/* BADGES */
+
+.badge{
+
+    min-width: 140px;
+    height: 38px;
+
+    padding: 0 16px;
+
+    border-radius: 8px;
+
+    color: white;
+
+    font-weight: 600;
+    font-size: 14px;
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+
+}
+.blue{
+    background: #1670d8;
+}
+
+.red{
+    background: #dd2525;
+}
+
+.green{
+    background: #0a9e33;
+}
+
+.yellow{
+    background: #d4b100;
+}
+
+/* BOTÃO VISUALIZAR */
+
+.btn-view{
+    background: #555;
+    color: white;
+
+    border: none;
+
+    padding: 5px 10px;
+    border-radius: 8px;
+
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    cursor: pointer;
+}
+
+/* PAGINAÇÃO */
+
+.pagination{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+
+    padding: 20px;
+}
+
+.pagination button{
+    width: 40px;
+    height: 40px;
+
+    border: 1px solid #aaa;
+    background: white;
+
+    cursor: pointer;
+}
+
+.pagination .active{
+    background: #666;
+    color: white;
+}
+
+select, input{
+
+    width: 240px;
+    height: 45px;
+
+    padding: 0 15px;
+
+    border: 1px solid #c7c7c7;
+    border-radius: 10px;
+
+    background: white;
+
+    font-size: 14px;
+    font-family: "Montserrat", sans-serif;
+
+    color: #333;
+
+    cursor: pointer;
+
+}
+
+.view_details_button {
+    text-decoration: none;
+    color: #f5f5f5;
+    font-family: "Montserrat", sans-serif;
+    font-weight: 600;
+    font-size: 14px;
+}

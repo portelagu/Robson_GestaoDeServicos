@@ -1,0 +1,51 @@
+    <!DOCTYPE html>
+    <html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="css/geral.css">
+        <link rel="stylesheet" href="css/login.css">
+        <title>Tela de Login - Robson</title>
+    </head>
+
+    <body>
+        <section class="sign-in-section">
+        
+            <aside class="signin-form-section">
+
+                <div class="signin-form-description">
+                    <h1 class="signin-form-title">Acessar Conta</h1>
+                    <p class="signin-form-subtitle">Bem-vindo(a) novamente</p>
+                </div>
+                    
+                <form action="#" class="signin-form">
+                    
+
+                    <div class='signin-form-input-div'>
+                    <img src='./img/icons/icon_email.png' alt="ícone de e-mail" class="signin-form-icon" />
+                    <input type="email" class="signin-form-element" placeholder='Digite o seu e-mail' required/>
+                    </div>
+
+                    <div class='signin-form-input-div'>
+                    <img src='./img/icons/icon_password.png' alt="ícone de senha" class="signin-form-icon" />
+                    <input type="password" class="signin-form-element" placeholder='Digite a senha' id="password" required/>
+                    </div>
+                    <p id="password-error" class="password-error"></p>
+
+                    <div class='signin-form-input-submit-div'>
+                        <input type="submit" class="sign-in-form-submit" value="Entrar" />
+                    </div>
+
+                        <p class="signin-form-login-option">Usuário novo? <a href="./cadastro.html" class='signin-form-login-link'>Cadastre-se aqui</a></p>
+                </form>
+            </aside>
+            <div class='signin-image-div'><img src='./img/illustrations/ilu_login.png' alt="ilustração de uma pessoa logando em um sistema" class='signin-image'/></div>
+        </section>
+
+        <script src="./js/login.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    </body>
+    </html>

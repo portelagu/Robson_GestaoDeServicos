@@ -1,0 +1,239 @@
+/* -- Geral -- */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #efefef;
+    color: #333;
+}
+
+/* -- Login -- */
+
+.sign-in-section {
+    display: flex;
+    min-height: 100vh;
+}
+
+/* -- Área do formulário -- */
+
+.signin-form-section {
+    width: 50%;
+    background-color: #780000;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    min-height: 100vh;
+
+    padding: 40px 0;
+}
+
+/* -- Título e descrição -- */
+
+.signin-form-description {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+
+    margin-bottom: 30px;
+}
+
+.signin-form-title {
+    font-size: 70px;
+    font-weight: 700;
+
+    color: #E5E5E5;
+
+    margin-top: 20px;
+}
+
+.signin-form-subtitle {
+    font-size: 25px;
+    font-weight: 400;
+
+    color: #E5E5E5;
+}
+
+/* -- Formulário -- */
+
+.signin-form {
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center;
+    align-items: center;
+}
+
+/* -- Inputs -- */
+
+.signin-form-input-div {
+    background-color: #E5E5E5;
+
+    display: flex;
+    align-items: center;
+
+    width: 70%;
+
+    gap: 10px;
+
+    padding: 12px 15px;
+
+    border-radius: 15px;
+
+    margin: 7px 0;
+}
+
+.signin-form-icon {
+    width: 22px;
+    height: 22px;
+
+    object-fit: contain;
+}
+
+.signin-form-element {
+    background-color: #E5E5E5;
+
+    width: 100%;
+
+    border: none;
+
+    font-size: 16px;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+.signin-form-element::placeholder {
+    color: #780000;
+}
+
+.signin-form-element:focus {
+    outline: none;
+}
+
+/* -- Botão submit -- */
+
+.signin-form-input-submit-div {
+    background-color: #E5E5E5;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    width: 70%;
+
+    padding: 12px;
+
+    border-radius: 15px;
+
+    margin-top: 10px;
+
+    cursor: pointer;
+}
+
+.sign-in-form-submit {
+    background-color: transparent;
+
+    border: none;
+
+    color: #780000;
+
+    font-weight: 600;
+    font-size: 25px;
+
+    cursor: pointer;
+
+    font-family: 'Montserrat', sans-serif;
+}
+
+/* -- Link cadastro -- */
+
+.signin-form-login-option {
+    color: #E5E5E5;
+
+    margin-top: 10px;
+
+    font-size: 14px;
+}
+
+.signin-form-login-link {
+    font-weight: 700;
+
+    color: #E5E5E5;
+
+    text-decoration: none;
+}
+
+.signin-form-login-link:hover {
+    text-decoration: underline;
+}
+
+/* -- Imagem -- */
+
+.signin-image-div {
+    width: 50%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+.signin-image {
+    max-width: 80%;
+    height: auto;
+}
+
+/* -- Responsividade -- */
+
+@media (max-width: 900px) {
+
+    .sign-in-section {
+        flex-direction: column-reverse;
+    }
+
+    .signin-form-section {
+        width: 100%;
+
+        padding: 30px 20px;
+    }
+
+    .signin-image-div {
+        width: 100%;
+
+        padding: 30px 20px 10px 20px;
+    }
+
+    .signin-image {
+        max-width: 300px;
+    }
+
+    .signin-form-title {
+        font-size: 45px;
+    }
+
+    .signin-form-subtitle {
+        font-size: 18px;
+    }
+
+    .signin-form-input-div,
+    .signin-form-input-submit-div {
+        width: 90%;
+    }
+}
+
+.password-error {
+    color: #ffb3b3;
+    font-size: 14px;
+    margin-top: 5px;
+    margin-bottom: 10px;
+}
